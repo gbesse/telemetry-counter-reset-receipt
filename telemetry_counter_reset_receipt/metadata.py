@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Identifier les remises à zéro ambiguës dans une série de télémétrie', 'en': 'Identify ambiguous resets in a telemetry counter series', 'es': 'Identificar reinicios ambiguos en una serie de telemetría'}

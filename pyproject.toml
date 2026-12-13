@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telemetry-counter-reset-receipt"
+version = "0.1.0a1"
+description = "FR: Identifier les remises à zéro ambiguës dans une série de télémétrie | EN: Identify ambiguous resets in a telemetry counter series | ES: Identificar reinicios ambiguos en una serie de telemetría"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+telemetry-counter-reset-receipt = "telemetry_counter_reset_receipt.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["telemetry_counter_reset_receipt*"]
